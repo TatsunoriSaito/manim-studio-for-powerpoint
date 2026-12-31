@@ -1,0 +1,28 @@
+name: Report from another computer
+description: Tell us whether the example deck plays on your computer. This helps even if everything works
+labels: [compatibility]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Open `examples/demo/demo.pptx`, start the slide show, and click through it. You do not need to install anything.
+  - type: input
+    id: office
+    attributes:
+      label: PowerPoint version
+      placeholder: Microsoft 365, version 2611, 64-bit, Windows 11
+    validations:
+      required: true
+  - type: checkboxes
+    id: results
+    attributes:
+      label: What works?
+      options:
+        - label: Every click plays the next step, without blank or old pictures in between
+        - label: Going back one step and playing it again works
+        - label: Clicking on the animation itself goes to the next step
+        - label: A PDF export shows the final state of every animation
+  - type: textarea
+    id: notes
+    attributes:
+      label: What did not work, or looked wrong?

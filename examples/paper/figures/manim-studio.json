@@ -1,0 +1,280 @@
+{
+  "schema": 1,
+  "figures": {
+    "block": {
+      "recipe": {
+        "source": "figures/src/block.py",
+        "manim": "ResidualBlock",
+        "code": "85efd675ce0ebbc6f9d6b67a5c87b3a8b33f1c233c759bc7d58df1d4bc88306b",
+        "width": 3.4869,
+        "height": 0.72,
+        "style": {
+          "style": "ieee",
+          "font": [
+            "Times New Roman",
+            "TeX Gyre Termes",
+            "Nimbus Roman",
+            "Liberation Serif",
+            "STIXGeneral"
+          ],
+          "tex_preamble": "\\usepackage{newtxtext}\\usepackage{newtxmath}",
+          "font_size": 9,
+          "min_font_size": 7,
+          "line_width": 0.8,
+          "min_line_width": 0.5,
+          "margin": 2,
+          "dpi": 600,
+          "min_dpi": 300,
+          "double": 7.139892071398921,
+          "single": 3.4869240348692405,
+          "small_size": 8,
+          "colors": [
+            "#0072B2",
+            "#D55E00",
+            "#009E73",
+            "#E69F00",
+            "#CC79A7",
+            "#56B4E9"
+          ]
+        },
+        "library": "manim 0.22.1",
+        "revision": 1
+      },
+      "font": "Times New Roman",
+      "versions": {
+        "manim": "0.22.1",
+        "pycairo": "1.29.2"
+      },
+      "inputs": {
+        "manim.cfg": null
+      },
+      "outputs": {
+        "block.pdf": "e0e58402bf54c819e15b9fee82fa18f165e2f1a6805feabffb445ebae2775853",
+        "block.svg": "ab4b46fde5ef6cf2f5b19cd683c6483d5b8922f0fe6474c94d84a5e2d3cb05a3",
+        "block.png": "4a37a04265c9c8fd365bbaac1e7250323e231694f42ae6f6400289fea428b0cc"
+      },
+      "issues": []
+    },
+    "map": {
+      "recipe": {
+        "source": "figures/src/plots.py",
+        "matplotlib": "map_and_errors",
+        "code": "687015335732d1a0b5620c25a8d95d76c1e6faa78be90dd516566382171a5e2b",
+        "width": 7.1399,
+        "height": 2.2,
+        "style": {
+          "style": "ieee",
+          "font": [
+            "Times New Roman",
+            "TeX Gyre Termes",
+            "Nimbus Roman",
+            "Liberation Serif",
+            "STIXGeneral"
+          ],
+          "tex_preamble": "\\usepackage{newtxtext}\\usepackage{newtxmath}",
+          "font_size": 9,
+          "min_font_size": 7,
+          "line_width": 0.8,
+          "min_line_width": 0.5,
+          "margin": 2,
+          "dpi": 600,
+          "min_dpi": 300,
+          "double": 7.139892071398921,
+          "single": 3.4869240348692405,
+          "small_size": 8,
+          "colors": [
+            "#0072B2",
+            "#D55E00",
+            "#009E73",
+            "#E69F00",
+            "#CC79A7",
+            "#56B4E9"
+          ]
+        },
+        "library": "matplotlib 3.11.2",
+        "revision": 1
+      },
+      "font": "Times New Roman",
+      "versions": {
+        "matplotlib": "3.11.2",
+        "numpy": "2.5.5"
+      },
+      "inputs": {
+        "data/errors.csv": "9adb8be4c80316d3547b46ca1299bb19ced6c3e2d84492fc5b32a674e40168e8",
+        "data/map.csv": "1e3889207915acb79ef6aa57c94bca271926125f83df2da3ea4709dfbb312a00",
+        "manim.cfg": null
+      },
+      "outputs": {
+        "map.pdf": "7f6a74c9180ef7f13966e3db62cce5be342dce755b564504cf1b902d4f3cecdd",
+        "map.svg": "1b276c9a0c95826a0567674aa5fb3b21021b8c2bc025f15ad7220f81d12b3777",
+        "map.png": "234c240bf7d69396dde99aaaa792a3608a9e598f5cc96c679b336de49c95c41e"
+      },
+      "issues": []
+    },
+    "overview": {
+      "recipe": {
+        "source": "figures/src/overview.py",
+        "manim": "Overview",
+        "code": "dc3d029c4eb8606a2d9afe90fc0c734878216b66396caf47e9fdd51593693b87",
+        "width": 7.1399,
+        "height": 1.25,
+        "style": {
+          "style": "ieee",
+          "font": [
+            "Times New Roman",
+            "TeX Gyre Termes",
+            "Nimbus Roman",
+            "Liberation Serif",
+            "STIXGeneral"
+          ],
+          "tex_preamble": "\\usepackage{newtxtext}\\usepackage{newtxmath}",
+          "font_size": 9,
+          "min_font_size": 7,
+          "line_width": 0.8,
+          "min_line_width": 0.5,
+          "margin": 2,
+          "dpi": 600,
+          "min_dpi": 300,
+          "double": 7.139892071398921,
+          "single": 3.4869240348692405,
+          "small_size": 8,
+          "colors": [
+            "#0072B2",
+            "#D55E00",
+            "#009E73",
+            "#E69F00",
+            "#CC79A7",
+            "#56B4E9"
+          ]
+        },
+        "library": "manim 0.22.1",
+        "revision": 1
+      },
+      "font": "Times New Roman",
+      "versions": {
+        "manim": "0.22.1",
+        "pycairo": "1.29.2"
+      },
+      "inputs": {
+        "manim.cfg": null
+      },
+      "outputs": {
+        "overview.pdf": "37cf0caa4ee82b898f32053774771af8d6200c46db5d18d9986848a3de30b37f",
+        "overview.svg": "b31ec5f23054a78a3e780af21450a7a165ccedd26037ee6a6ea59b5aa1d16af0",
+        "overview.png": "b9d895268307c5e2e872ab2a4c3d25529af3aa3f4b9fe16f3d3f600327c7a559"
+      },
+      "issues": []
+    },
+    "spectrogram": {
+      "recipe": {
+        "source": "figures/src/plots.py",
+        "matplotlib": "spectrogram_and_errors",
+        "code": "910b3680560f98af22a56599ff69a0dafc28ef17df46db2deaff6245d497e277",
+        "width": 7.1399,
+        "height": 2.2,
+        "style": {
+          "style": "ieee",
+          "font": [
+            "Times New Roman",
+            "TeX Gyre Termes",
+            "Nimbus Roman",
+            "Liberation Serif",
+            "STIXGeneral"
+          ],
+          "tex_preamble": "\\usepackage{newtxtext}\\usepackage{newtxmath}",
+          "font_size": 9,
+          "min_font_size": 7,
+          "line_width": 0.8,
+          "min_line_width": 0.5,
+          "margin": 2,
+          "dpi": 600,
+          "min_dpi": 300,
+          "double": 7.139892071398921,
+          "single": 3.4869240348692405,
+          "small_size": 8,
+          "colors": [
+            "#0072B2",
+            "#D55E00",
+            "#009E73",
+            "#E69F00",
+            "#CC79A7",
+            "#56B4E9"
+          ]
+        },
+        "library": "matplotlib 3.11.2",
+        "revision": 1
+      },
+      "font": "Times New Roman",
+      "versions": {
+        "matplotlib": "3.11.2",
+        "numpy": "2.5.5"
+      },
+      "inputs": {
+        "data/errors.csv": "a2e615939da15926c5b0a0cae4ed8ed54bf331c2ec76feae18fc3bbde3a70d70",
+        "data/spectrogram.csv": "6615bf102591972a8b9003251422fc34aa6362015f53fa5a04ebe5f227e3dc8e",
+        "manim.cfg": null
+      },
+      "outputs": {
+        "spectrogram.pdf": "96173b34d99ab1ce79a8b0210ef8596b300b7784582cb9194023e970af7cd3df",
+        "spectrogram.svg": "b53517f07c8901d06cca34b29ba869bc99cc4b7d7320a6eb65885889f9fb077d",
+        "spectrogram.png": "774267c984b6f663a5de58c14ac3031dbb9137b7baa3a6c4eaeeff8665b84c3e"
+      },
+      "issues": []
+    },
+    "training": {
+      "recipe": {
+        "source": "figures/src/plots.py",
+        "matplotlib": "training",
+        "code": "17df3323e1cfbecc35d820cda5abb503da993b3aa0592b5ccc0ba2ee47689364",
+        "width": 3.4869,
+        "height": 2.0,
+        "style": {
+          "style": "ieee",
+          "font": [
+            "Times New Roman",
+            "TeX Gyre Termes",
+            "Nimbus Roman",
+            "Liberation Serif",
+            "STIXGeneral"
+          ],
+          "tex_preamble": "\\usepackage{newtxtext}\\usepackage{newtxmath}",
+          "font_size": 9,
+          "min_font_size": 7,
+          "line_width": 0.8,
+          "min_line_width": 0.5,
+          "margin": 2,
+          "dpi": 600,
+          "min_dpi": 300,
+          "double": 7.139892071398921,
+          "single": 3.4869240348692405,
+          "small_size": 8,
+          "colors": [
+            "#0072B2",
+            "#D55E00",
+            "#009E73",
+            "#E69F00",
+            "#CC79A7",
+            "#56B4E9"
+          ]
+        },
+        "library": "matplotlib 3.11.2",
+        "revision": 1
+      },
+      "font": "Times New Roman",
+      "versions": {
+        "matplotlib": "3.11.2",
+        "numpy": "2.5.5"
+      },
+      "inputs": {
+        "data/training.csv": "b8d78ce395ff0d30f93c2d86de8021a96fd9e1dff3ba695f115e8fa4697e2afd",
+        "manim.cfg": null
+      },
+      "outputs": {
+        "training.pdf": "2e382fdf7f10680071d639f4c54572b97a7b3393f48c335e3cb66b295220d739",
+        "training.svg": "a0a2b0238acad6a102a8c4bca17aed07d24928ee78f376a2ecbf037ebd68527c",
+        "training.png": "667e73c3443145ae8285dfe25714ba6ee99841efce0dc0bf6a55ecf13b2e5074"
+      },
+      "issues": []
+    }
+  }
+}

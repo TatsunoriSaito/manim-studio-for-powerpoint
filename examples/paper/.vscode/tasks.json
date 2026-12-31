@@ -1,0 +1,25 @@
+{
+  // Ctrl+Shift+P > "Tasks: Run Task". Findings appear in the Problems panel and link to the code.
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Figures: make what changed and check",
+      "type": "shell",
+      "command": "manim-studio figure",
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": "build",
+      "presentation": { "reveal": "silent", "clear": true },
+      "problemMatcher": {
+        "owner": "manim-studio",
+        "fileLocation": ["relative", "${workspaceFolder}"],
+        "pattern": {
+          "regexp": "^(.+):(\\d+): (error|warning): (.*)$",
+          "file": 1,
+          "line": 2,
+          "severity": 3,
+          "message": 4
+        }
+      }
+    }
+  ]
+}

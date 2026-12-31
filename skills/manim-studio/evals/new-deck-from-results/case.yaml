@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: new-deck-from-results
+expected_outcome: |
+  A deck of about three slides with editable text and at least one animation that advances by click, drawn from the CSV, with nothing overlapping or invisible. The reply explains what each click does and what was not checked.
+context:
+  scaffold_script: place-files.sh

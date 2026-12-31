@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manim-studio-for-powerpoint"
+dynamic = ["version"]
+description = "Put Manim animations into PowerPoint slides as replaceable parts that play click by click"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Tatsunori Saito" }]
+keywords = ["manim", "powerpoint", "pptx", "animation", "presentation", "slides", "scientific-visualization"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Education",
+  "Intended Audience :: Science/Research",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Graphics :: Presentation",
+  "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = ["pywin32>=306; sys_platform == 'win32'"]
+
+[project.optional-dependencies]
+# The lowest versions that pass the tests. python-pptx is not used by the tool itself, but by the
+# demo and by agents that write the text of a deck. Manim 0.22.0 fails to draw pictures with Pillow 13.
+render = ["manim>=0.22.1", "matplotlib>=3.10", "pypdf>=4.3", "python-pptx>=1.0"]
+dev = ["pytest>=8", "ruff"]
+
+[project.urls]
+Homepage = "https://github.com/TatsunoriSaito/manim-studio-for-powerpoint"
+Documentation = "https://github.com/TatsunoriSaito/manim-studio-for-powerpoint/tree/main/docs"
+Issues = "https://github.com/TatsunoriSaito/manim-studio-for-powerpoint/issues"
+Changelog = "https://github.com/TatsunoriSaito/manim-studio-for-powerpoint/blob/main/CHANGELOG.md"
+
+[project.scripts]
+manim-studio = "manim_studio.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "manim_studio.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "manim: renders with Manim (needs the 'render' extra)",
+  "powerpoint: drives a real PowerPoint; skipped unless it is reachable and has no open presentation",
+]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+extend-exclude = ["skills", "examples"]  # scenes as researchers write them
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

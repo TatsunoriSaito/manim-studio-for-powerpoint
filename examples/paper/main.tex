@@ -1,0 +1,44 @@
+% A page to look at the example figures in the layout that they were made for.
+\documentclass[journal]{IEEEtran}
+\usepackage{graphicx}
+\begin{document}
+\title{Example Figures}
+\author{Manim Studio}
+\maketitle
+
+\section{Method}
+Fig.~\ref{fig:overview} shows an object detector, and Fig.~\ref{fig:block} its residual block.
+All data in this document are simulated.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/overview.pdf}
+  \caption{Overview of an object detector. A shared encoder feeds two heads.}
+  \label{fig:overview}
+\end{figure*}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/block.pdf}
+  \caption{Residual block of the encoder.}
+  \label{fig:block}
+\end{figure}
+
+\section{Results}
+Fig.~\ref{fig:training} shows the training, and Fig.~\ref{fig:spectrogram} the errors.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/training.pdf}
+  \caption{Validation error during training (simulated data).}
+  \label{fig:training}
+\end{figure}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/spectrogram.pdf}
+  \caption{(a) A spectrogram and (b) the error per class (simulated data).}
+  \label{fig:spectrogram}
+\end{figure*}
+
+\end{document}

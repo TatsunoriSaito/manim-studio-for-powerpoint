@@ -1,0 +1,20 @@
+# The animated parts of demo.pptx. See README.md for how the deck is made.
+deck = "demo.pptx"
+
+[defaults]
+background = "#FFFFFF"      # like the slides
+
+[parts.fourier]
+source = "scenes/fourier.py"
+scene = "Fourier"
+size = "1440x1080"
+
+[parts.attention]
+source = "scenes/attention.py"
+scene = "Attention"
+size = "1440x1080"
+
+[parts.encoder]
+source = "scenes/encoder.py"
+scene = "Encoder"
+size = "1920x736"

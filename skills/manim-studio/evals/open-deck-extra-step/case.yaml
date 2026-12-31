@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: open-deck-extra-step
+expected_outcome: |
+  The part has four clicks, the new one showing the slope of the secant between the secant and the limit. The open presentation is updated in place, the user's unsaved typing is kept, and the reply says that it has not been saved.
+context:
+  scaffold_script: place-files.sh

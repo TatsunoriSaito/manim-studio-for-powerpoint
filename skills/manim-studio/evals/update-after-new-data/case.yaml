@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: update-after-new-data
+expected_outcome: |
+  The accuracy figure shows the new results with a red line, at the same place. The method figure is untouched. The reply points out that the text on the slide still says 91.2 %.
+context:
+  scaffold_script: place-files.sh

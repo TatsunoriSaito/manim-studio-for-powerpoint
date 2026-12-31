@@ -1,0 +1,12 @@
+{
+  "name": "manim-studio-for-powerpoint",
+  "owner": { "name": "Tatsunori Saito" },
+  "description": "Skills for making animated PowerPoint slides and paper figures with Manim.",
+  "plugins": [
+    {
+      "name": "manim-studio",
+      "source": "./",
+      "description": "Animated PowerPoint slides and figures for papers, made with Manim."
+    }
+  ]
+}

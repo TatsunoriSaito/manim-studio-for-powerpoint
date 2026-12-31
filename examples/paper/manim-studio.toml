@@ -1,0 +1,43 @@
+# Figures of a paper (IEEE, two columns), and the same figures as animations for a talk.
+#
+#   manim-studio figure          makes figures/*.pdf, .svg and .png, and checks them
+#   manim-studio latex           prints the code for main.tex
+#   manim-studio insert overview puts the animated version on a slide
+
+[paper]
+style = "ieee"
+main = "main.tex"
+
+[figures.overview]
+source = "figures/src/overview.py"
+scene = "Overview"
+width = "double"
+height = "1.25in"
+caption = "Overview of an object detector. A shared encoder feeds two heads."
+
+[figures.block]
+source = "figures/src/block.py"
+scene = "ResidualBlock"
+width = "single"
+height = "0.72in"
+caption = "Residual block of the encoder."
+
+[figures.training]
+source = "figures/src/plots.py"
+plot = "training"
+width = "single"
+height = "2.0in"
+caption = "Validation error during training (simulated data)."
+
+[figures.spectrogram]
+source = "figures/src/plots.py"
+plot = "spectrogram_and_errors"
+width = "double"
+height = "2.2in"
+caption = "(a) A spectrogram and (b) the error per class (simulated data)."
+
+[parts.overview]
+figure = "overview"
+
+[parts.training]
+figure = "training"

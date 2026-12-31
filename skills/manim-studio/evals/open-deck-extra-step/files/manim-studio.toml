@@ -1,0 +1,9 @@
+deck = "lecture.pptx"
+
+[defaults]
+background = "#FFFFFF"
+size = "1200x900"
+
+[parts.derivative]
+source = "scenes/derivative.py"
+scene = "Derivative"

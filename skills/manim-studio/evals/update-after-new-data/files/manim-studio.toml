@@ -1,0 +1,13 @@
+deck = "talk.pptx"
+
+[defaults]
+background = "#FFFFFF"
+size = "1200x900"
+
+[parts.method]
+source = "scenes/figures.py"
+scene = "Method"
+
+[parts.accuracy]
+source = "scenes/figures.py"
+scene = "Accuracy"

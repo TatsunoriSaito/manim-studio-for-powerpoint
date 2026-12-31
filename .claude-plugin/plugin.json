@@ -1,0 +1,10 @@
+{
+  "name": "manim-studio",
+  "description": "Animated PowerPoint slides and figures for papers, made with Manim. Needs the manim-studio command line tool, which is installed separately.",
+  "version": "0.1.0",
+  "author": { "name": "Tatsunori Saito" },
+  "homepage": "https://github.com/TatsunoriSaito/manim-studio-for-powerpoint",
+  "repository": "https://github.com/TatsunoriSaito/manim-studio-for-powerpoint",
+  "license": "MIT",
+  "keywords": ["manim", "powerpoint", "animation", "figures", "research"]
+}

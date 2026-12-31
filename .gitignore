@@ -1,0 +1,14 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+/parts/
+/media/
+*.pptx
+!/examples/demo/demo.pptx
+*.pdf
+# The sample paper: its figures are tracked, what LaTeX makes is not.
+!/examples/paper/figures/*.pdf
+/examples/paper/main.*
+!/examples/paper/main.tex

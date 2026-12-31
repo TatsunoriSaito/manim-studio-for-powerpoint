@@ -1,0 +1,9 @@
+# Which Manim scenes are parts of which deck. Keep this file next to the deck.
+deck = "talk.pptx"          # without this line: the presentation that is open in PowerPoint
+
+[defaults]
+background = "#FFFFFF"      # the colour of your slides; Manim's own default is black
+
+[parts.derivative]          # the id of the part; the deck stores this id, and no paths or code
+source = "scenes/derivative.py"
+scene = "Derivative"

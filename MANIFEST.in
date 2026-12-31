@@ -1,0 +1,2 @@
+# The tests need files of the repository (examples, documents), so they are not part of the source package.
+prune tests
