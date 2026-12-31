@@ -109,7 +109,8 @@ def test_timeout_and_failed_render_keep_the_old_part(tmp_path):
 def test_ctrl_c_stops_all_scenes_at_once(tmp_path, name):
     """So does closing the terminal, or pressing "stop" in the add-in."""
     make_project(tmp_path, SMALL + part("a", "Endless") + part("b", "Endless"))
-    command = [sys.executable, "-m", "manim_studio.cli", "render"]
+    # Both at once, also on a computer with few processors, where one after the other is usual.
+    command = [sys.executable, "-m", "manim_studio.cli", "render", "--jobs", "2"]
     process = subprocess.Popen(
         command,
         cwd=tmp_path,
